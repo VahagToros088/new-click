@@ -91,3 +91,8 @@ li.new { animation: appear 0.3s ease; }
   .row input { flex: none; }
   .stats strong { font-size: 20px; }
 }
+
+/* Գլխավոր էջ */
+.menu { display: grid; gap: 14px; margin-top: 24px; }
+.menu a { text-decoration: none; transition: 0.2s; }
+.menu a:hover { transform: translateY(-2px); box-shadow: 0 0 20px #ff3dcb88; }
